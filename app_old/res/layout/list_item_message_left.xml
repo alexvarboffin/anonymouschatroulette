@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llaa"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical" 
+    android:clickable="false">
+
+    <LinearLayout
+        android:id="@+id/v1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/pad_10dp"
+        android:background="@drawable/chat_bubble_gray"
+        android:clickable="false"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/pad_1dp"
+        android:paddingLeft="@dimen/pad_chat_item"
+        android:paddingRight="@dimen/pad_10dp"
+        android:paddingTop="@dimen/pad_5dp" >
+
+            <TextView
+                android:id="@+id/txtMsg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:maxLines="4"
+                android:textColor="@color/main_color_gray_dk"
+                android:textSize="@dimen/txt_15sp" 
+                android:clickable="false"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lblMsgFrom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignRight="@+id/v1"
+            android:layout_below="@+id/v1"
+            android:layout_marginLeft="@dimen/pad_20dp"
+            android:layout_marginTop="@dimen/pad_5dp"
+            android:textColor="@color/mes_time"
+            android:textSize="@dimen/txt_14sp" />
+
+</LinearLayout>

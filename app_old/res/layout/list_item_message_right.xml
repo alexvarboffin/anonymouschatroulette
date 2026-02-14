@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llaa"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#34495e"
+    android:clickable="false"
+    android:gravity="right"
+    android:longClickable="false"
+    android:orientation="vertical"
+    android:paddingTop="7dp" >
+
+    <LinearLayout
+        android:id="@+id/v1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginLeft="@dimen/pad_10dp"
+        android:background="@drawable/chat_bubble_green"
+        android:clickable="false"
+        android:gravity="center"
+        android:longClickable="false"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/pad_5dp"
+        android:paddingLeft="@dimen/pad_15dp"
+        android:paddingRight="@dimen/pad_chat_item"
+        android:paddingTop="@dimen/pad_5dp" >
+
+            <TextView
+                android:id="@+id/txtMsg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:clickable="false"
+                android:longClickable="false"
+                android:maxLines="4"
+                android:textColor="@color/white"
+                android:textSize="@dimen/txt_15sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lblMsgFrom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignRight="@+id/v1"
+            android:layout_below="@+id/v1"
+            android:layout_marginRight="@dimen/pad_20dp"
+            android:layout_marginTop="@dimen/pad_5dp"
+            android:textColor="@color/mes_time"
+            android:textSize="@dimen/txt_14sp" />
+
+</LinearLayout>

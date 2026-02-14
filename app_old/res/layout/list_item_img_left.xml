@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llaa"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="false"
+    android:focusable="false"
+    android:gravity="left"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:id="@+id/v1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_gravity="left"
+        android:layout_marginRight="@dimen/pad_10dp"
+        android:background="@drawable/chat_bubble_gray"
+        android:clickable="false"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/pad_5dp"
+        android:paddingLeft="@dimen/pad_chat_item"
+        android:paddingRight="@dimen/pad_15dp"
+        android:paddingTop="@dimen/pad_5dp" >
+
+      <RelativeLayout
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:gravity="center" >
+
+            <ImageView
+                android:id="@+id/imageView1"
+                android:layout_width="@dimen/maximagen"
+                android:layout_height="@dimen/maximagen"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:adjustViewBounds="true"
+                android:maxHeight="@dimen/maximagen"
+                android:maxWidth="@dimen/maximagen"
+                android:scaleType="centerCrop" />
+        </RelativeLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lblMsgFrom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/mes_time"
+            android:textSize="@dimen/txt_14sp"
+            android:layout_alignRight="@+id/v1"
+            android:layout_below="@+id/v1"
+            android:layout_marginTop="@dimen/pad_5dp"
+            android:layout_marginRight="@dimen/pad_20dp"
+            />
+</LinearLayout>

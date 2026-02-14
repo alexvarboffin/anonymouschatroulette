@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" >
+    
+    <!-- android:icon="@drawable/ic_camera_btn" -->
+    
+    <item android:id="@+id/action_camshot"
+          android:title="@string/action_camshot"
+          
+          android:showAsAction="ifRoom|withText" />
+    
+    <!-- Settings, should always be in the overflow -->
+    <item android:id="@+id/action_new_chat"
+          android:title="@string/btn_start"
+          android:showAsAction="never" />
+    
+    <!--  android:icon="@drawable/ic_camera_btn" -->
+    
+    <item android:id="@+id/action_sound" 
+        android:title="@string/menu_sounds" 
+        
+        android:checkable="true" android:checked="true" />  
+</menu>

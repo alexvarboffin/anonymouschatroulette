@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="cut_app_name">РђРЅРѕРЅРёРјРЅС‹Р№ С‡Р°С‚ СЂСѓР»РµС‚РєР°\nAnonChat</string>
+    <string name="app_name">AnonChat</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="title">РђРЅРѕРЅРёРјРЅС‹Р№ С‡Р°С‚</string>
+    <string name="author_name">Р—РґРµСЃСЊ РІС‹ РјРѕР¶РµС‚Рµ РїРѕРѕР±С‰Р°С‚СЊСЃСЏ С‚РµС‚-Р°-С‚РµС‚\nСЃ РЅРѕРІС‹РјРё Р»СЋРґСЊРјРё, РїРѕР»РЅРѕСЃС‚СЊСЋ Р°РЅРѕРЅРёРјРЅРѕ</string>
+    <string name="author_url">РџСЂРёСЃРѕРµРґРёРЅСЏР№С‚РµСЃСЊ!</string>
+    <string name="enter_name">Enter your name</string>
+    <string name="btn_send">РћС‚РїСЂ.</string>
+    <string name="btn_start">РќР°С‡Р°С‚СЊ\nС‡Р°С‚</string>
+    
+    <string name="btn_save_log">РЎРѕС…СЂР°РЅРёС‚СЊ\nР»РѕРі</string>
+    
+    <string name="welcome">Р”РѕР±СЂРѕ РїРѕР¶Р°Р»РѕРІР°С‚СЊ РІ РЅР°С€ С‡Р°С‚!</string>
+    
+    <string name="help">Help</string>
+    <string name="couldnt_rate">couldnt_rate</string>
+    <string name="btnTakePicture">Capture Image</string>
+    <string name="btnRecordVideo">Record Video</string>
+    <string name="or">(or)</string>
+    <string name="btnUploadToServer">РћС‚РїСЂР°РІРёС‚СЊ\nС„РѕС‚Рѕ</string>
+    
+    <string name="btn_cancel">РћС‚РјРµРЅР°</string>
+    <string name="btn_exit">Р’С‹С…РѕРґ</string>
+    <string name="action_camshot">РћС‚РїСЂР°РІРёС‚СЊ С„РѕС‚Рѕ</string>
+    
+    <string name="about_text">
+    <b>РђРЅРѕРЅРёРјРЅС‹Р№ С‡Р°С‚</b>\n
+    Р§Р°С‚ РґР»СЏ Р±С‹СЃС‚СЂРѕРіРѕ, Р°РЅРѕРЅРёРјРЅРѕРіРѕ РѕР±С‰РµРЅРёСЏ\n
+    <b>Р’РµСЂСЃРёСЏ 1.5</b>\n\n
+    РСЃРїРѕР»СЊР·СѓСЏ РЅР°С€ Р°РЅРѕРЅРёРјРЅС‹Р№ С‡Р°С‚, Р’С‹ СЃРѕРіР»Р°С€Р°РµС‚РµСЃСЊ СЃРѕ СЃР»РµРґСѓСЋС‰РёРјРё СѓСЃР»РѕРІРёСЏРјРё:\n
+    1. РќРµ РёСЃРїРѕР»СЊР·СѓР№С‚Рµ С‡Р°С‚ РµСЃР»Рё РІР°Рј РЅРµС‚ 18-Рё Р»РµС‚\n
+    2. Р’ С‡Р°С‚Рµ РЅРµ РґРѕРїСѓСЃРєР°СЋС‚СЃСЏ РѕСЃРєРѕСЂР±Р»РµРЅРёСЏ, СЃРµРєСЃСѓР°Р»СЊРЅС‹Рµ РґРѕРјР°РіР°С‚РµР»СЊСЃС‚РІР°, РїСѓР±Р»РёРєР°С†РёСЏ РїРµСЂСЃРѕРЅР°Р»СЊРЅС‹С… РґР°РЅРЅС‹С….\n
+    3. РРЅС‹Рµ РґРµР№СЃС‚РІРёСЏ РЅР°СЂСѓС€Р°СЋС€РёРµ Р·Р°РєРѕРЅРѕРґР°С‚РµР»СЊСЃС‚РІРѕ Р’Р°С€РµР№ СЃС‚СЂР°РЅС‹. \n
+    4. Р’ РЅР°С€РµРј С‡Р°С‚Рµ СЃРїРµС†РёР°Р»СЊРЅРѕ РЅРµС‚ СЂРµРіРёСЃС‚СЂР°С†РёРё, РЅРµС‚ РїР°СЂРѕР»РµР№ Рё РЅРµС‚ Р°РґРјРёРЅРѕРІ. \n\n
+    Р’СЃРµ РїРѕР»СѓС‡РµРЅРЅС‹Рµ РІ С‡Р°С‚Рµ С„РѕС‚Рѕ СЃРѕС…СЂР°РЅСЏСЋС‚СЃСЏ РІ С„Р°Р№Р»РѕРІРѕР№ СЃРёСЃС‚РµРјРµ РІР°С€РµРіРѕ СѓСЃС‚СЂРѕР№СЃС‚РІР°, \n
+    РїРѕ Р°РґСЂРµСЃСѓ /mnt/sdcard/req_images/Image-[random_name].jpg
+    
+    \n\n
+    РЎРѕС…СЂР°РЅРµРЅРЅС‹Рµ РІР°РјРё Р»РѕРіРё РЅР°С…РѕРґСЏС‚СЃСЏ РІ РїР°РїРєРµ /mnt/sdcard/chat_log/ log_[РґР°С‚Р°_СЃРѕС…СЂР°РЅРµРЅРёСЏ].txt
+	</string>
+    
+    <string name="about_title">Рћ РїСЂРѕРіСЂР°РјРјРµ</string>
+    <string name="online">1</string>
+    <string name="action_search">РџРѕРёСЃРє</string>
+    
+<string name="true_log">Р›РѕРі СѓСЃРїРµС€РЅРѕ СЃРѕС…СЂР°РЅРµРЅ</string>
+<string name="false_log">РћС€РёР±РєР° С„Р°Р№Р»РѕРІРѕР№ СЃРёСЃС‚РµРјС‹</string>
+
+<string name="text_tab1">Р­С‚Рѕ РїРµСЂРІР°СЏ РІРєР»Р°РґРєР°</string>
+<string name="text_tab2">Р­С‚Рѕ РІС‚РѕСЂР°СЏ РІРєР»Р°РґРєР°</string>
+<string name="text_tab3">Р­С‚Рѕ С‚СЂРµС‚СЊСЏ РІРєР»Р°РґРєР°</string>
+<string name="text_tab_header">РЎРІРѕР№ Р·Р°РіРѕР»РѕРІРѕРє</string>
+
+<string name="menu_sounds">Р’РєР». РѕРїРѕРІРµС‰РµРЅРёРµ</string>
+<string name="err_network">РћС€РёР±РєР° СЃРІСЏР·Рё СЃ СЃРµСЂРІРµСЂРѕРј</string>
+
+
+<string name="popup_about">Р’С‹ Р·Р°РєРѕРЅС‡РёР»Рё С‡Р°С‚, Р° СЌС‚Рѕ РѕС‚Р»РёС‡РЅС‹Р№ РїРѕРІРѕРґ РЅР°Р№С‚Рё СЃРµР±Рµ СЃРѕР±РµСЃРµРґРЅРёРєР° РїРѕРёРЅС‚РµСЂРµСЃРЅРµР№</string>
+
+</resources>

@@ -1,0 +1,67 @@
+<resources>
+<style name="AppBaseTheme" parent="Theme.AppCompat.Light" >
+        <!--
+            Theme customizations available in newer API levels can go in
+            res/values-vXX/styles.xml, while customizations related to
+            backward-compatibility can go here.
+        -->
+        <item name="actionOverflowMenuStyle">@style/CMOptionsMenu</item>
+        <item name="android:actionBarStyle">@style/MyActionBarTheme</item>
+    </style>
+
+    <!-- Application theme. -->
+    <style name="AppTheme" parent="AppBaseTheme">
+        <!-- All customizations that are NOT specific to a particular API-level can go here. -->
+        
+    </style>
+
+<!-- Application theme. -->
+    <style name="ChatAppTheme" parent="@android:style/Theme.Holo.Light">
+        <item name="android:actionBarStyle">@style/MyActionBarTheme</item>
+    </style>
+  
+    <style name="MyActionBarTheme" parent="@android:style/Widget.Holo.Light.ActionBar">
+        <item name="android:background">@color/actionbar</item>
+        <item name="android:titleTextStyle">@style/TitleTextStyle</item>
+        <item name="android:actionMenuTextColor">@color/white</item>
+        
+        
+    <item name="android:textColorPrimary">@color/white</item>
+    <item name="android:textColorSecondary">@color/white</item>
+    <item name="android:textColor">@color/white</item>
+    </style>
+     
+    <style name="MyStatusBarTheme" parent="@android:style/Widget.Holo.Light.ActionBar">
+        <item name="android:background">@color/status_bar</item>
+        <item name="android:titleTextStyle">@style/TitleTextStyle</item>
+        
+        <item name="android:textColorPrimary">@color/white</item>
+        
+        
+        <item name="actionMenuTextColor">@color/white</item>
+  <!-- android:textColorSecondary is the color of the menu
+       overflow icon (three vertical dots) -->
+  <item name="android:textColorSecondary">@color/white</item>
+  
+    </style>
+    
+     <style name="TitleTextStyle" parent="android:TextAppearance.Holo.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/white</item>
+        <!-- item name="android:fontFamily">sans-serif-light</item> -->
+    </style>
+    
+<style name="CMOptionsMenu" parent="Widget.AppCompat.PopupMenu.Overflow">
+     <item name="android:popupBackground">#ff0000</item>
+</style> 
+
+<style name="btn" parent="android:Widget.Holo.Light.Button">
+        <item name="android:minHeight">1dp</item>
+        <item name="android:minWidth">1dp</item>
+    </style>
+    
+<style name="btn_white_large" parent="@style/btn">
+          <item name="android:background">@drawable/green_btn</item>
+          <item name="android:textColor">@color/white</item>
+          <item name="android:textSize">@dimen/txt_18sp</item>
+     </style>
+</resources>

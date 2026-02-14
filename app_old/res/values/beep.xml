@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+     <integer-array name="beep">
+		<item>@raw/contacts_online</item>
+        <item>@raw/contacts_offline</item>
+        <item>@raw/message_inbound</item>
+        <item>@raw/message_outbound</item>
+    </integer-array>   
+</resources>
